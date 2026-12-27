@@ -1,49 +1,77 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Тимур — Telegram-боты на Python</title>
-  <meta name="description" content="Тимур, студент из Ташкента. Telegram-боты на Python.">
+  <title>Timur — Telegram bots in Python</title>
+  <meta name="description" content="Timur, an IT student from Tashkent. Telegram bots in Python.">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Английский текст написан прямо здесь, русский лежит рядом в атрибутах data-ru -->
+  <nav>
+    <span class="logo">~/timur</span>
+    <button id="lang" type="button" lang="ru" aria-label="Переключить на русский">RU</button>
+  </nav>
+
   <main>
-    <header>
-      <p class="prompt">&gt; whoami<span class="cursor"></span></p>
-      <h1>Тимур</h1>
-      <p class="lead">Студент первого курса IT из Ташкента. Делаю Telegram-ботов на Python.</p>
+    <header class="hero">
+      <div>
+        <p class="prompt">&gt; whoami<span class="cursor"></span></p>
+        <h1 data-ru="Привет, я <span>Тимур</span>">Hi, I'm <span>Timur</span></h1>
+        <p class="lead" data-ru="Студент первого курса IT из Ташкента. Делаю Telegram-ботов на Python.">First-year IT student from Tashkent. I build Telegram bots in Python.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects" data-ru="Мои проекты">My projects</a>
+          <a class="button" href="https://github.com/Xakuya">GitHub</a>
+        </div>
+      </div>
+
+      <figure class="chat">
+        <div class="chat-top">
+          <span class="avatar">⏰</span>
+          <div>
+            <strong data-ru="Бот-напоминалка">Reminder bot</strong>
+            <small data-ru="бот">bot</small>
+          </div>
+        </div>
+        <div class="messages">
+          <p class="msg me">/remind 10m <span data-ru="проверить чайник">check the kettle</span></p>
+          <p class="msg bot" data-ru="Запомнил. Напомню 27.12 в 14:10: проверить чайник">Got it. I'll remind you on 27.12 at 14:10: check the kettle</p>
+          <p class="msg bot" data-ru="Напоминаю: проверить чайник">Reminder: check the kettle</p>
+        </div>
+        <figcaption data-ru="Пример переписки">Example chat, translated: the bot replies in Russian</figcaption>
+      </figure>
     </header>
 
-    <section>
-      <h2>// навыки</h2>
-      <ul class="tags">
-        <li>Python</li>
-        <li>python-telegram-bot</li>
-        <li>SQLite</li>
-        <li>Git</li>
+    <section class="reveal">
+      <h2 data-ru="// навыки">// skills</h2>
+      <ul class="skills">
+        <li><strong>Python</strong><span data-ru="язык, на котором написан бот">the language my bot is written in</span></li>
+        <li><strong>python-telegram-bot</strong><span data-ru="команды и отложенные сообщения">commands and scheduled messages</span></li>
+        <li><strong>SQLite</strong><span data-ru="хранение напоминаний">storing reminders</span></li>
+        <li><strong>Git</strong><span data-ru="история изменений кода">version history</span></li>
       </ul>
     </section>
 
-    <section>
-      <h2>// проекты</h2>
+    <section class="reveal" id="projects">
+      <h2 data-ru="// проекты">// projects</h2>
       <article class="card">
-        <h3>Бот-напоминалка для Telegram</h3>
-        <p>Присылает напоминание в нужное время или через заданный промежуток.</p>
-        <ul>
-          <li>список активных напоминаний и отмена;</li>
-          <li>правка команды заменяет напоминание;</li>
-          <li>напоминания не пропадают после перезапуска.</li>
+        <h3 data-ru="Бот-напоминалка для Telegram">Telegram reminder bot</h3>
+        <p data-ru="Присылает напоминание в нужное время или через заданный промежуток.">Sends you a reminder at a given time or after a delay.</p>
+        <ul class="features">
+          <li data-ru="Список активных напоминаний и отмена">List and cancel active reminders</li>
+          <li data-ru="Правка команды заменяет напоминание">Editing a command replaces the reminder</li>
+          <li data-ru="Напоминания не пропадают после перезапуска">Reminders survive a restart</li>
         </ul>
-        <pre><code>/remind 18:30 купить хлеб
-/remind 10m проверить чайник</code></pre>
-        <a class="button" href="https://github.com/Xakuya/introduction/tree/main/reminder-bot">Код на GitHub →</a>
+        <a class="button" href="https://github.com/Xakuya/introduction/tree/main/reminder-bot" data-ru="Код на GitHub →">Code on GitHub →</a>
       </article>
     </section>
 
-    <section>
-      <h2>// связаться</h2>
-      <p><a href="https://github.com/Xakuya">github.com/Xakuya</a></p>
+    <section class="reveal contact">
+      <h2 data-ru="// связаться">// contact</h2>
+      <p data-ru="Нужен бот? Найди меня на GitHub.">Need a bot? Find me on GitHub.</p>
+      <a class="button primary" href="https://github.com/Xakuya">github.com/Xakuya</a>
     </section>
   </main>
 </body>
