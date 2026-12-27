@@ -49,15 +49,11 @@ main {
 
 nav {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   padding-top: 24px;
 }
 
-.logo {
-  color: var(--bright);
-  font-family: var(--mono);
-}
 
 #lang {
   padding: 6px 16px;
