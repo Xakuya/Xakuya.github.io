@@ -35,9 +35,15 @@
           </div>
         </div>
         <div class="messages">
-          <p class="msg me">/remind 10m <span data-ru="проверить чайник">check the kettle</span></p>
-          <p class="msg bot" data-ru="Запомнил. Напомню 27.12 в 14:10: проверить чайник">Got it. I'll remind you on 27.12 at 14:10: check the kettle</p>
-          <p class="msg bot" data-ru="Напоминаю: проверить чайник">Reminder: check the kettle</p>
+          <p class="msg me" data-ru="выпить витамины">take vitamins</p>
+          <p class="msg bot" data-ru="Как часто?">How often?</p>
+          <div class="keys">
+            <span data-ru="Один раз">Once</span>
+            <span class="picked" data-ru="Каждый день">Every day</span>
+            <span data-ru="По дням">Selected days</span>
+          </div>
+          <p class="msg bot" data-ru="Запомнил. 🔁 каждый день в 09:00">Got it. 🔁 every day at 09:00</p>
+          <p class="msg bot" data-ru="Напоминаю: выпить витамины">Reminder: take vitamins</p>
         </div>
         <figcaption data-ru="Пример переписки">Example chat</figcaption>
       </figure>
@@ -47,7 +53,7 @@
       <h2 data-ru="// навыки">// skills</h2>
       <ul class="skills">
         <li><strong>Python</strong><span data-ru="язык, на котором написан бот">the language my bot is written in</span></li>
-        <li><strong>python-telegram-bot</strong><span data-ru="команды и отложенные сообщения">commands and scheduled messages</span></li>
+        <li><strong>python-telegram-bot</strong><span data-ru="кнопки, меню и расписания">buttons, menus and scheduling</span></li>
         <li><strong>SQLite</strong><span data-ru="хранение напоминаний">storing reminders</span></li>
         <li><strong>Git</strong><span data-ru="история изменений кода">version history</span></li>
       </ul>
@@ -57,11 +63,14 @@
       <h2 data-ru="// проекты">// projects</h2>
       <article class="card">
         <h3 data-ru="Бот-напоминалка для Telegram">Telegram reminder bot</h3>
-        <p data-ru="Присылает напоминание в нужное время или через заданный промежуток.">Sends you a reminder at a given time or after a delay.</p>
+        <p data-ru="Напоминает разово или регулярно. Всё делается кнопками, команды не нужны.">One-time or repeating reminders. Everything works with buttons, no commands needed.</p>
         <ul class="features">
-          <li data-ru="Список активных напоминаний и отмена">List and cancel active reminders</li>
-          <li data-ru="Правка команды заменяет напоминание">Editing a command replaces the reminder</li>
-          <li data-ru="Напоминания не пропадают после перезапуска">Reminders survive a restart</li>
+          <li data-ru="Каждый день или по выбранным дням недели">Daily or on selected weekdays</li>
+          <li data-ru="Английский и русский язык">English and Russian</li>
+          <li data-ru="Свой часовой пояс">Your own time zone</li>
+          <li data-ru="Прошлые тексты кнопками: не надо печатать заново">Previous texts as buttons, no retyping</li>
+          <li data-ru="Отмена и «отложить на 10 минут»">Cancel and snooze for 10 minutes</li>
+          <li data-ru="Напоминания не теряются без интернета и после перезапуска">Reminders survive restarts and lost connection</li>
         </ul>
         <a class="button" href="https://github.com/Xakuya/introduction/tree/main/reminder-bot" data-ru="Код на GitHub →">Code on GitHub →</a>
       </article>
