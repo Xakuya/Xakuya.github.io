@@ -222,8 +222,6 @@ h3 {
 /* Сообщения появляются по очереди */
 .msg:nth-child(1) { animation-delay: 0.4s; }
 .msg:nth-child(2) { animation-delay: 1.2s; }
-.msg:nth-child(4) { animation-delay: 2.6s; }
-.msg:nth-child(5) { animation-delay: 3.6s; }
 
 /* Кнопки под сообщением бота, как в Telegram */
 .keys {
@@ -233,14 +231,48 @@ h3 {
   animation: pop 0.4s 1.8s both;
 }
 
-.keys span {
-  padding: 4px 10px;
+.keys button {
+  padding: 6px 10px;
   border: 1px solid var(--border);
   border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font: inherit;
   font-size: 0.85rem;
+  cursor: pointer;
 }
 
-.keys .picked {
+.keys button:hover {
+  background: rgba(63, 224, 143, 0.3);
+}
+
+/* display: flex выше иначе перебивает атрибут hidden */
+.keys[hidden],
+.msg[hidden],
+.note[hidden] {
+  display: none;
+}
+
+/* Мелкая подпись внутри чата */
+.note {
+  width: 100%;
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+#answer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* После нажатия ответ появляется сразу, без очереди */
+#answer .msg {
+  animation-delay: 0s;
+}
+
+.keys button.picked {
   border-color: var(--accent);
   color: var(--bright);
 }

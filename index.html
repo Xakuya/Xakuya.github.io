@@ -37,15 +37,20 @@
         <div class="messages">
           <p class="msg me" data-ru="выпить витамины">take vitamins</p>
           <p class="msg bot" data-ru="Как часто?">How often?</p>
-          <div class="keys">
-            <span data-ru="Один раз">Once</span>
-            <span class="picked" data-ru="Каждый день">Every day</span>
-            <span data-ru="По дням">Selected days</span>
+          <div class="keys" id="kinds">
+            <button type="button" data-kind="once" data-ru="Один раз">Once</button>
+            <button type="button" data-kind="daily" class="picked" aria-pressed="true" data-ru="Каждый день">Every day</button>
+            <button type="button" data-kind="days" data-ru="По дням">Selected days</button>
           </div>
-          <p class="msg bot" data-ru="Запомнил. 🔁 каждый день в 09:00">Got it. 🔁 every day at 09:00</p>
-          <p class="msg bot" data-ru="Напоминаю: выпить витамины">Reminder: take vitamins</p>
+          <!-- Всё, что ниже, меняет script.js после нажатия на кнопку -->
+          <div id="days" class="keys" hidden></div>
+          <div id="answer" aria-live="polite">
+            <p class="msg bot" id="saved">Got it. 🔁 every day at 09:00</p>
+            <p class="msg bot" id="reminder">Reminder: take vitamins</p>
+            <p class="note" id="next">Next one: tomorrow at 09:00</p>
+          </div>
         </div>
-        <figcaption data-ru="Пример переписки">Example chat</figcaption>
+        <figcaption data-ru="Пример переписки: нажми на кнопки">Example chat: tap the buttons</figcaption>
       </figure>
     </header>
 
